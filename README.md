@@ -29,7 +29,7 @@ CRUD-сервис для управления задачами, написанн
 ### Инструкция
 1. Клонируйте репозиторий:
    
-    git clone https://github.com/твой-ник/task-manager-api.git
+    git clone https://github.com/skvinyt/task-manager-api.git
     cd task-manager-api
    
 2. Настройте подключение к БД в `src/main/resources/application.properties`.
@@ -48,5 +48,5 @@ CRUD-сервис для управления задачами, написанн
     ./gradlew test
 
 ## Другие проекты
-* [Finance Tracker API](https://github.com/твой-ник/finance-tracker-api) — REST API для учёта финансов с микросервисной архитектурой, транзакциями и отказоустойчивостью.
-* [Notification Service](https://github.com/твой-ник/notification-service) — микросервис для отправки уведомлений.
+* [Finance Tracker API](https://github.com/skvinyt/finance-tracker-api) — REST API для учёта финансов с микросервисной архитектурой, транзакциями и отказоустойчивостью.
+* [Notification Service](https://github.com/skvinyt/notification-service) — микросервис для отправки уведомлений.
