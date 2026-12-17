@@ -29,9 +29,6 @@ dependencies {
     // Flyway (миграции БД)
     implementation 'org.flywaydb:flyway-core'
     implementation 'org.flywaydb:flyway-database-postgresql' // Важно для Flyway 10+
-    // Lombok (опционально, но удобно для сокращения кода)
-    compileOnly 'org.projectlombok:lombok'
-    annotationProcessor 'org.projectlombok:lombok'
     // Тестирование
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'

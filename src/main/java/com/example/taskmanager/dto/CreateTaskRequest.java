@@ -1,6 +1,7 @@
 package com.example.taskmanager.dto;
 
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
 public record CreateTaskRequest(
@@ -12,5 +13,7 @@ public record CreateTaskRequest(
         String description,
 
         @Size(max = 20, message = "Status must not exceed 20 characters")
+        @Pattern(regexp = "TODO|IN_PROGRESS|DONE",
+                 message = "Status must be one of: TODO, IN_PROGRESS, DONE")
         String status
 ) {}
